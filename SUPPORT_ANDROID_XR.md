@@ -1,11 +1,17 @@
-# MemoVision Support — Android XR
+# MemoVision Support — Android
 
-MemoVision is a card-matching puzzle game for Android XR devices, published by Meshy on Google Play.
+MemoVision is a card-matching puzzle game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-MemoVision opens as a window in your space. Look at a card and pinch to turn it over (or point with your hand or a controller and pinch).
+On a phone or tablet, MemoVision fills the screen and turns with your device, upright or sideways. Tap a card to turn it over. Swipe in from the edge of the screen only to show the system bars.
+
+On a headset, MemoVision opens as a window in your space. Look at a card and pinch to turn it over (or point with your hand or a controller and pinch).
 
 - **The goal:** find every matching pair. Each level opens with every card face up for a moment, then turns them face down.
 - **Turn cards over:** turn over two cards: a matching pair stays face up, the rest turn back.
@@ -13,7 +19,7 @@ MemoVision opens as a window in your space. Look at a card and pinch to turn it 
 - **Lives:** each level allows a number of wrong matches, shown as Lives at the top. Run out and the level is lost; **Try Again** deals it again.
 - **Twists:** later levels add a clock and a flip budget (top right), and some worlds have a rule of their own: Timed Peek, Mirage (decoy cards with no twin), Chain Combo, Freeze (cards flip back on their own), Shuffle (cards trade places), Mixed and Lava (some positions flip back faster). The line under the top bar names the level's twists.
 - **Stuck?** The lightbulb turns every card face up again for a few seconds. It uses one reveal credit the first time you reveal a level; after that it's free for that level.
-- **Restart** deals the level again. **Back** closes a window, then leaves the level.
+- **Restart** deals the level again. **Back** (on a phone, the back gesture) closes a window, then leaves the level.
 
 ## Worlds
 
@@ -36,7 +42,7 @@ MemoVision opens as a window in your space. Look at a card and pinch to turn it 
 
 ## Privacy
 
-See the [MemoVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [MemoVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
 
 ---
 
