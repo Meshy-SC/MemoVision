@@ -1,6 +1,6 @@
 # MemoVision – Privacy Policy
 
-**Last updated: August 9, 2026**
+**Last updated: December 18, 2026**
 
 ## Overview
 
@@ -28,6 +28,12 @@ Your audio settings — background music and sound effects — and your appearan
 
 In-app purchases are processed entirely by Apple through the App Store. The App receives only the anonymous transaction records needed to unlock what you bought. **We never see or store your name, payment details, or Apple Account credentials.**
 
+To recognize players who had MemoVision before Iron's free levels became a 10-level demo — they keep all 100 Iron levels — the App also checks, on your device, whether progress was already saved there and when your Apple Account first downloaded the App, as reported by the App Store. Both stay on your device and are never sent to us.
+
+### 4. Game Center Leaderboards
+
+MemoVision has Game Center leaderboards: "All Worlds" and one for each world (Iron to Legend). When you are signed in to Game Center, the App sends your scores (10, 7 or 5 points per cleared level, by stars; your total, and each world's total) to Apple's Game Center, which shows them with your Game Center nickname to other players and your friends. Game Center is Apple's service and is covered by Apple's privacy policy. We do not receive your Game Center identity or your scores. You can sign out of Game Center, or hide your profile, in your device's Settings.
+
 ---
 
 ## Information We Do NOT Collect
@@ -35,7 +41,7 @@ In-app purchases are processed entirely by Apple through the App Store. The App 
 - We do **not** collect your name, email address, or any other personal information.
 - We do **not** use third-party analytics, advertising SDKs, or tracking technologies.
 - We do **not** track you across apps or websites owned by other companies.
-- We do **not** share any data with third parties.
+- We do **not** share any data with third parties (your leaderboard scores go to Apple's Game Center only while you are signed in to it).
 - We do **not** collect location data.
 - We do **not** access your camera, microphone, photos, or contacts.
 - We do **not** display advertisements of any kind.
@@ -71,6 +77,7 @@ We retain nothing, because we receive nothing. Your game data is held on your ow
 
 - **Reset your progress** — **Settings → Reset All Progress** clears level completions, star ratings, and scores. Purchased worlds, reveal credits, and unlocked reveals are deliberately kept, since those were paid for.
 - **Delete everything on the device** — deleting the App removes all of its local data.
+- **Remove your leaderboard scores** — through Apple (Settings › Game Center), or by signing out of Game Center.
 - **Delete the iCloud copy** — the synced copy is removed from your Apple Account through your device's iCloud settings, under the App's storage entry.
 
 Because we never collect or receive personal data, there is no account to close, no consent to revoke, and no deletion request to send us — there is nothing held on our side to delete. If you have a question about any of this, write to us at the address below and we will answer it.
@@ -81,8 +88,8 @@ Because we never collect or receive personal data, there is no account to close,
 
 MemoVision offers optional one-time purchases:
 
-- **World unlocks** — unlock all levels in a paid world (the Iron world is free in full, and level 1 of every other world is free to try).
-- **All-worlds bundle** — unlock every paid world at once.
+- **World unlocks** — unlock the rest of a world (the first 10 levels of Iron and level 1 of every other world are free to play).
+- **All-worlds bundle** — unlock every world at once.
 - **Reveal credit packs** — consumable credits that show you a level's board again.
 
 There are no subscriptions and no recurring charges. All purchases are handled by Apple; restore them at any time from **Settings → Restore Purchases**.
@@ -111,6 +118,7 @@ The App uses the following Apple-provided frameworks, each governed by Apple's o
 |---|---|
 | iCloud / CloudKit | Sync game progress across your devices |
 | StoreKit | Process in-app purchases |
+| Game Center | Leaderboards (your scores, shown with your Game Center nickname) |
 
 MemoVision includes no third-party SDKs whatsoever. For more information, please refer to [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
